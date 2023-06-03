@@ -7,6 +7,6 @@ Coding standard I follow:
 
 - Code has to be simple, avoid clever trick that hard to be understood by human.
 
-- Code has to work.
+- Code has to work in a way that it is intended.
 
 Happy hacking.
